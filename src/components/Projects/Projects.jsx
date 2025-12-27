@@ -1,6 +1,6 @@
 import "./Projects.css";
 
-export default function Projects(){
+export default function Projects() {
   return (
     <section className="growthzi-projects">
       <div className="growthzi-projects-inner">
@@ -8,5 +8,5 @@ export default function Projects(){
         <p>Selected projects will appear here.</p>
       </div>
     </section>
-  )
+  );
 }
