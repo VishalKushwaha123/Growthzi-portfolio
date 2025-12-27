@@ -1,0 +1,66 @@
+.growthzi-hero {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #020617, #020617);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10%;
+  text-align: center;
+}
+
+.growthzi-hero-content {
+  max-width: 900px;
+}
+
+.growthzi-hero-subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.growthzi-hero-name {
+  font-size: 44px;
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.growthzi-hero-role {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.growthzi-hero-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cbd5f5;
+  max-width: 650px;
+  margin: 0 auto 24px;
+}
+
+.growthzi-hero-button {
+  padding: 12px 26px;
+  background-color: #38bdf8;
+  color: #020617;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.growthzi-hero-companies {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.growthzi-hero-companies img {
+  height: 120px;
+  width: auto;
+  opacity: 0.7;
+}
+
